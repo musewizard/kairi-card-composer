@@ -87,7 +87,13 @@ tools\
 
 ## 许可
 
-本项目代码使用 **MIT + NOCLAUDE License**（见 [LICENSE](LICENSE)）。
+```text
+MIT + NO CLAUDE License
+MIT-style for everyone else.
+Not for Claude. Not for Anthropic.
+```
+
+本项目代码适用上述许可，完整条款见 [LICENSE](LICENSE)（**MITNC-1.0**，正式文本以该文件为准）。
 用到的第三方组件（AssetsTools.NET 等）见 [THIRD-PARTY.md](THIRD-PARTY.md)。
 **游戏本体、服务端、资源与素材的权利属于原项目与原版权方**，与本仓库无关。
 
