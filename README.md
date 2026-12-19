@@ -87,7 +87,7 @@ tools\
 
 ## 许可
 
-本项目代码使用 **MIT 许可**（见 [LICENSE](LICENSE)）。
+本项目代码使用 **MIT + NOCLAUDE License**（见 [LICENSE](LICENSE)）。
 用到的第三方组件（AssetsTools.NET 等）见 [THIRD-PARTY.md](THIRD-PARTY.md)。
 **游戏本体、服务端、资源与素材的权利属于原项目与原版权方**，与本仓库无关。
 
